@@ -11,6 +11,11 @@
   padding-top: 100px;
 }
 
+a {
+  font-size: 18px;
+  padding: 16px;
+}
+
 
 /*HERO IMAGE STYLE HERE*/
 
@@ -63,3 +68,7 @@
 }
 
 /*CUSTOM HERO BUTTONS ENDs here*/
+
+footer {
+  background-color: #F5F5F5;
+}
