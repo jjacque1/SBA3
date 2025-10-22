@@ -5,6 +5,13 @@
   font-family: "Bai Jamjuree", sans-serif;
 }
 
+/*SECTION Padding*/
+
+.padding-top {
+  padding-top: 140px;
+}
+
+
 /*HERO IMAGE STYLE HERE*/
 
 .hero-section {
