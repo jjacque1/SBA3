@@ -11,12 +11,6 @@
   padding-top: 100px;
 }
 
-a {
-  font-size: 18px;
-  padding: 16px;
-}
-
-
 /*HERO IMAGE STYLE HERE*/
 
 .hero-section {
@@ -25,7 +19,6 @@ a {
   background-repeat: no-repeat;
   background-position: center top;
 }
-
 
 /*CUSTOM HERO BUTTONS Starts here*/
 
@@ -70,5 +63,14 @@ a {
 /*CUSTOM HERO BUTTONS ENDs here*/
 
 footer {
-  background-color: #F5F5F5;
+  background-color: #f5f5f5;
+}
+
+@media (max-width: 990px) {
+  .center-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-self: center;
+  }
 }
